@@ -1,8 +1,15 @@
 {
   "date": "2026-12-05",
-  "fetched_at_utc": "2026-12-05T14:36:08+00:00",
+  "fetched_at_utc": "2026-12-05T16:48:36+00:00",
   "sectors": {
     "Oil": [
+      {
+        "title": "Seized Russian tanker carrying 700,000 barrels of oil sparks council 'environmental disaster' warning - LBC",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQejVtTHNzczc0VHpnQkQwd3pzal9HSW40VFhlZmhEcWZGNnhYTFBCa3lvb1REYjJqSnVLcEt2eXIzaFBtYWp3eGdzMnVzaVhTa2JaajZnUml1UFdFaE92THRGMUV5RHdrVkVFU3ZQRzVZdEtSS2ZUa1NqdlF1bDk0VEVjaDBLOXYxcmZ4NUJ3SHo?oc=5",
+        "published": "Sat, 05 Dec 2026 16:27:28 GMT",
+        "source": "LBC",
+        "query": "Russia oil sanctions tanker"
+      },
       {
         "title": "Is there an oil spill on the Jurassic Coast? No, but Dorset Council warns over a seized Russian tanker - Nacionale",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU1FYaS1XQ3lCTnplNGtXSVg3MTNGd0RhODlLNmhrQVFlSUd1eWFySjZKQi1uaEo1cTBJZlFVcnVnc0N3TEtJZjM0YmNocW1VRENaNEFBajBNdmlPOFFFMTVPS2xqaTNLNVVhMWxBWm9FYjRtMlNCdEFrQW9wT0JObUpiNmVHajVtdjFHRnpuQThzSGV1WVhsSEdoSGNpYUV2VXNmLXpwbDItc1gyYy04VE9jTVR3b1V1dGc?oc=5",
@@ -16,13 +23,6 @@
         "published": "Sat, 05 Dec 2026 10:21:13 GMT",
         "source": "BBC",
         "query": "Russia oil sanctions tanker"
-      },
-      {
-        "title": "Strategic Oil Reserve Buying Set to Support Crude Demand Through 2028 - EnergyNow.com",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc2NrcWFuNXRIbm9FbUZHSUllMHMzQ1oySzVxdmxUeDRrUDRway1WNTZrdnRHYTA1Q1Fjd1dCMjlyOC1xUVM1NHBIRmFfa0JrUXV4Mmtqb1J4c2hraklGM2EtdVJYd3J4MmVvVXRDNmM3YXluNHExYWpRUXlqLWJuRlkzb1lNUjE4VVNHdHQwdmo2enZLT1poMVhFZ2JVRHBkWGc?oc=5",
-        "published": "Sat, 05 Dec 2026 10:06:47 GMT",
-        "source": "EnergyNow.com",
-        "query": "OPEC+ output decision"
       },
       {
         "title": "US oil rig count unchanged in week ending Dec. 4 - Anadolu Ajans\u0131",
@@ -39,11 +39,11 @@
         "query": "OPEC+ output decision"
       },
       {
-        "title": "Cuba-Bound Tanker Carrying Russian Fuels to Test Trump Blockade - EnergyNow.com",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmNpVkNyQmZxZUtlNDBsdGZETXZ3c2xaOWpOX1Z5X0Z6VVFKVjdsZWNhZTE2S1pRai1Xal9MS2Voc2ZXZVl1dmFtbVlrRDJJWFEzTjBkeVkxdHh0STZWY3o0dGFrUmpHMC14aDZwZjl3Q3VvZG9KdUQxcVhQVzhxUTFjdFF6LWJoQkdBSGNEVHdXamdnSVZqejBR?oc=5",
-        "published": "Fri, 04 Dec 2026 23:05:21 GMT",
-        "source": "EnergyNow.com",
-        "query": "Russia oil sanctions tanker"
+        "title": "Crude markets ignore attacks, focus on surplus - Oil & Gas Journal",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUXRKYzlSLU5FaXp3cG5NWEtNLUZaUjhuTUo4U3ZQR0ZtbmF5WWxMYWtwVlZvMlZ0MThiREdXNGJXQm0xSHo2Qks4M3VXdnRTT1VRLVJEN3VHdnpSUndQNFU2ZGFTRlZZN01mNkpvVDlYMFFNcmlBZzFNcFJzelhEalhneEdyd3NSUFFUSmN0eWNqVlR1VGF1cFZMNG5qQ3B0a2xlM3RRWk16VF9iZVJBdUhWR0NHU3lE?oc=5",
+        "published": "Fri, 04 Dec 2026 23:14:59 GMT",
+        "source": "Oil & Gas Journal",
+        "query": "Brent crude oil prices"
       },
       {
         "title": "Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns \u2014 WTI Closes at $83.15, Brent at $91.63 - EnergyNow.com",
@@ -83,18 +83,18 @@
         "query": "China copper demand smelter"
       },
       {
+        "title": "AL Circle Analysis: 15% EU tariff cap, 605% US duties meet Ball\u2019s $650m push, India\u2019s EV and grid expansion - AL Circle",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTEFNZ2xEQkY4cE56MExTS2FCV1ZEdjlMbGJtUk9JOTI3d1VzOWFic0h6eFpLR0VJV2xWOFNWaWFVMGNDSURLUVlXNmd6Vm54a0FFTFhzd2VtY204dXVpb0dRcWY0bl9vWmtEdzl2dE83dDlZek5rTjVudXZTbnhubHk2SlFQUXJPX1BzMmtDMEJhd3M5dDd2UHdKaC1fbDY3QWhmRm8zeC1rRWtNZFJubW9rb1YtbW9UVE53MXJLMmhZNW5PeWNPejZvQUxkMWdNT2c?oc=5",
+        "published": "Sat, 05 Dec 2026 06:55:00 GMT",
+        "source": "AL Circle",
+        "query": "aluminium tariffs"
+      },
+      {
         "title": "India: Copper prices remain mixed; LME recovery supports domestic market - BigMint",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVHd0Z3U4eE56YUwzcVdoYThvcVNvV256YjhyME1tVHhlVTgwVnpOWTNDVldyQnpUbW4tbHZsTFRXUFFjRUFOSFN6T2NTQ0x4M0Q1MEozYjBtR1IwUjREMy1yR25CTDAwWlhsQWNoZTJWaEFGMm5QRV90SnI0SUttaFdudDhIUFhuUFlTallkREoxMGhhbG82T1RLYXpZRG40VHZJaWlRbUZxV3F5dDlnNHA5RmU4aG8?oc=5",
         "published": "Sat, 05 Dec 2026 06:50:52 GMT",
         "source": "BigMint",
         "query": "LME copper price"
-      },
-      {
-        "title": "Trump Tariff Reversal Could Cut Costs for US Energy Firms But Will Likely Leave Broader Flows Unchanged - EnergyNow",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbWVpWU1aazVlMlhNczhWQjVXajY0U00zdU5WZzZwMFFNdkxDZEgwQnhjRVFaLUNYc0czY3h5QzdkOXdMajkyVVByaURNOFQ4dVEwTk9yaWtIQ2ZFTkpCNTA5OWxvQTVxcEluMzU5T0ZRZElRay11eC1LWmY3ZllYQUFFTGplQ2hDanVJZ3NSTEFJbnhMTDAybkQ5SnFQZTZlbS1pR1B3VXFCb2RqNkJUXzI5WGxxVmdWSU1HTEwtZTJlbXhwR3l2YWdOOUd4dw?oc=5",
-        "published": "Fri, 04 Dec 2026 23:00:44 GMT",
-        "source": "EnergyNow",
-        "query": "aluminium tariffs"
       },
       {
         "title": "Tecnoglass CFO Santiago Giraldo Tells Finance Colombia How a Record Backlog Grew Through a Margin Squeeze - Finance Colombia",
@@ -104,11 +104,11 @@
         "query": "aluminium tariffs"
       },
       {
-        "title": "Copper hits record $14,533/tonne as mine supply falls 1.1% in H1 - scanx.trade",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVF8yd2VrRHVJU3lpOWZYdHVLMmk3V0hFTTZIQlJ6V1RJdUxVMDRKLWpubVhLdVZrbDhpcUpWTTFlbGd0ZVlzemRHY1RnTGt6eFN2dXdWSV94MVdlSVZwa0ZVR2hkNHNOU3JNb2phbHpkUjVWaFJ3VXM3aDB5THVXUEFRaEJ2VzJxNW5oZTRVYmNSd0g4QUFjTHkzOXZJekZnaU1TemUtbmxMdG8yWWc?oc=5",
-        "published": "Fri, 04 Dec 2026 20:44:00 GMT",
-        "source": "scanx.trade",
-        "query": "LME copper price"
+        "title": "African mineral wealth: a path to prosperity - IndustriALL Global Union",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM3IzUEdPNFVSNVZKN2lLZ0I0aE56bXFyUV9hTVBMVE1NX3U1d3ZNbUJOSXBKZVU3Smd6cld6RFMyVXU0VUIxX01EMFUxcHd1RzNaUkFHck5mOF9qNzZwbXppc2lrY093WThDaGplRGdIdHV0c3M5aXJua0ExdFVRMVpyUElKYl9WUG4zQ19fOUs?oc=5",
+        "published": "Fri, 04 Dec 2026 20:19:08 GMT",
+        "source": "IndustriALL Global Union",
+        "query": "cobalt DRC export"
       },
       {
         "title": "Copper price pares losses after US jobs data, set for weekly gain - Mining.com",
@@ -116,13 +116,6 @@
         "published": "Fri, 04 Dec 2026 18:07:54 GMT",
         "source": "Mining.com",
         "query": "LME copper price"
-      },
-      {
-        "title": "African mineral wealth: a path to prosperity - IndustriALL Global Union",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd2JQZEJPSlJaYjhyQ0FvcGNrR01nYUs3YkhHc3FMbWNWQjVLNnFjczJCZWhQNkZ1TzZxWk1uVzluejg2ajQ2SnN3a2xqUk5wbUhqd0ROYmJ1UXgwSGs1eFhFbnFvbG1IbnAxdWNCX2hIRThHSFhfR2dXWWtvUmhwODMxVHZGTUNLWFVHbE5TUQ?oc=5",
-        "published": "Fri, 04 Dec 2026 17:12:32 GMT",
-        "source": "IndustriALL Global Union",
-        "query": "cobalt DRC export"
       },
       {
         "title": "Copper price falls to one-week low as AI fears return to equities - Mining.com",
@@ -144,9 +137,30 @@
         "published": "Fri, 04 Dec 2026 16:09:07 GMT",
         "source": "news - Mongabay",
         "query": "cobalt DRC export"
+      },
+      {
+        "title": "BHP to invest USD 17.4 billion to double Australia copper production - IDNFinancials",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbC1HdkZVbUZqNnFSMmxGYmRnWTFqYXB2T3RRQ0p4WFpzdTBNSWZoYkNFNE5wcTlKaU02T3U1NjZQLUI3MlBXSURKWWRWazlyNThJTDdoNFo1cG9ENWVaS2YzMnBjekRZZDN4SnpDRzVjQ2tfUnRveWpxSEVCbDhHOF9EYUFuMzZDYUFzbG5Bb3d4SUxNR2JSYnVUd2FQb3N6c0MweGFqWVVJWUF6Rmc?oc=5",
+        "published": "Fri, 04 Dec 2026 12:20:00 GMT",
+        "source": "IDNFinancials",
+        "query": "China copper demand smelter"
       }
     ],
     "Gas & LNG": [
+      {
+        "title": "Qatar\u2019s 17% LNG Loss Lasts Until 2029, and Hormuz Is Delaying Its Expansion - Energy News Beat",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZFh0VjRhS1FHS0o1azVaaG1nRXRFNWFKaGpXY1UtdENUU0w4UjhxMUQwM0REcGRTVUFSSG1Nd0RyWnNDWXFnbm9TVlB5U2NUUDd5ZHhmQzRPUE42bHhIdFYzWXlHcjZ6TVlEeGhWNnNIMWxpR1FiNnZBN285MGFGR0luNUI2MDFwUnV0MFJnUkdZdW9BWUZlX0lUbndTM0dTanlxVzBR?oc=5",
+        "published": "Sat, 05 Dec 2026 13:48:03 GMT",
+        "source": "Energy News Beat",
+        "query": "Qatar LNG"
+      },
+      {
+        "title": "Qatar says Hormuz disruption has cost it billions as LNG repairs stretch to 2029 - PrimeXBT",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzU0TDk0UERYa0tLdTAyUmxqWE1oNDkycjkySmJ3aHZwYllSYXY4VmNiMVpvS2pYc1Fqcm9oVXV3Q2MtdzkzeUFVNkFvV1gxUzdiNGw0NjNvS2tQazNwaHRiV1Nya1FmN1VObHdWcExhVGpRSUVMblJOTU5LQnBxQm5pMzlJSWxMUkZuMTJzSnM0VmF4U2JWZUl5WlFiaEk5elFNSU83V0ZXYW8?oc=5",
+        "published": "Sat, 05 Dec 2026 13:02:13 GMT",
+        "source": "PrimeXBT",
+        "query": "Qatar LNG"
+      },
       {
         "title": "Qatar cites billions in losses over Hormuz crisis at Doha Forum - Euronews.com",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZjRHdXRqRU05d2xtRGFqRHBsb3B4NXBEcnRDckNKWG9tZVNfZHRUdDlkd0JRX3lFNWZ5cHZ6VW1UYVdtTms0MU9xN2lkN1JDeEo4cVAyQzBmVUVNN2U4cU5HM0wwWHFfM256aVZfN09odUNtNFdmVDA3X3M5blBDOW04UXZBSDNCNGRiY3VmQkNiRURTVWpvNlVnTDM0ZUNtRkFqX2VGWEc5anBuRGZvUnM1WU9meUxPZTNnX1NlbWJQX1BC?oc=5",
@@ -176,10 +190,10 @@
         "query": "Qatar LNG"
       },
       {
-        "title": "North Field delay: Hormuz blocks key equipment - DNE Africa",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15VUJ6aDhma2FwLUVzQ1g3R1BQVmpHTDVXMUFpZTR2YmpIS1FzdWtmalMxbHpKTjlEcXFLejB0MzRCUHd5Ry1TZVdycGFpazBqc2hJTHd5NjFjQjVVeDh1ZGJ1cXJWOE9nR0E?oc=5",
-        "published": "Sat, 05 Dec 2026 10:41:00 GMT",
-        "source": "DNE Africa",
+        "title": "Qatar Brings LNG Tankers Into Hormuz Despite Shipping Slowdown - EnergyNow.com",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVFmSDFRemJEREhkQVBYZzN6VUhYeEh3QUUtY1A0VVQzcS12RVhDb2pXYnp1dVMwdnFOVEhiVUw4QUVIalhLc1pQeXl4em5RTTJ1NHlfbnFtQlByTUtPc0xra0gxbUhjd0MxRGxSS25KejdoN1R4Y3JsRm9FRnhqSGQ2Tnhyc3Nsc21YNFdiRC1SOUpXa2c0Ug?oc=5",
+        "published": "Sat, 05 Dec 2026 10:51:37 GMT",
+        "source": "EnergyNow.com",
         "query": "Qatar LNG"
       },
       {
@@ -195,20 +209,6 @@
         "published": "Sat, 05 Dec 2026 01:03:54 GMT",
         "source": "Pipeline and Gas Journal",
         "query": "TTF gas price Europe storage"
-      },
-      {
-        "title": "LNG\u2019s waning reputation casts doubt on future growth - East Asia Forum",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN0FkaDVlQVBwN3pPemI4cW1DN2djdEhfMnIxeXBkUlB4VUFDQ1FjVlRTaG9COERINEhXWEVBTC02WXFXUVY1MEtRVXRSNm5TNkFOZ0JoWURKWU9vTHlSUE94WlRYOENlcDlmQmh4VmhRa181MmY2bkFvX3kzMnlVLVFwNG1LOTZQZnNFc0NKR2RqTUE?oc=5",
-        "published": "Fri, 04 Dec 2026 23:00:00 GMT",
-        "source": "East Asia Forum",
-        "query": "Qatar LNG"
-      },
-      {
-        "title": "Edison Says Qatar May Extend Gas Force Majeure, Sees US LNG Filling Gap - EnergyNow.com",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeUhhNUs3cjlhbi15d3NQQmhIU1hVVFk0UzZsVUg2cUI3OHBuS1Q1XzY0RGNvY05ielVsa3cxZlVsai1BYW9hcnNFYWZQenAydUwzaUVWT0pYWHRGVThIUUg5eE4wb1R4ZlpBLW45R0VxRThDeFdYMHMxaEhxMHdOVTRhSnVSbC13MkZYTlNad1dlZWIwZmlXaTVhcHNSRDAzX1Mw?oc=5",
-        "published": "Fri, 04 Dec 2026 22:57:21 GMT",
-        "source": "EnergyNow.com",
-        "query": "Qatar LNG"
       },
       {
         "title": "Tourmaline Expands International Natural Gas Price Exposure in Deal With Centalion - Natural Gas Intelligence",
@@ -241,6 +241,13 @@
         "query": "Newcastle coal"
       },
       {
+        "title": "Japan Shifts to Coal as LNG Prices Surge - IndexBox",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VVGlzVG56T2VmVW9WTWdCNGQ4X25TdXZ6TF9FNFlGa0VvaHlGVm5kRDdBX2ZtQXJwc2k3MWl0RllYRmRSY3prQ0ppSDJpaEFCZ0tHd2FBLVhhWk1oMk10dXAwMW5WSUVEbnhBM2kxMk1abDA5Y3AxRnhR?oc=5",
+        "published": "Sat, 05 Dec 2026 04:32:59 GMT",
+        "source": "IndexBox",
+        "query": "thermal coal price"
+      },
+      {
         "title": "SunCoke Energy, Inc. (SXC) Stock Price, News, Quote & History - Yahoo! Finance Canada",
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nQVRJdFdtaEZucF9vV0NsRGxQM2tmWVZlT3VYSXhMamxralpjSjU5S3lRbDRVRUgxSUY4UGw2UmhzX2hVRmM1bnZhY2xKSG1y?oc=5",
         "published": "Fri, 04 Dec 2026 18:35:55 GMT",
@@ -252,7 +259,7 @@
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa2E1UlRoTTBPd0ZnWU5zVlJmLXRLdGZqbmVqX2JwV0ZBazZ5ci1iZ1lXT0ZzX2JodU1lR0gyUnZYaUp6THBfazhkTllxeFRkOV9WSm41SDNDak01dXZlYWhmd1ZNTHQ4VmJQMU9nRVBOQVJjOGtSR2M3bmE3NVhQN1N4ZUhBdHIwTXl2WEN0ajVYTHF6S29DaWJPQ0E?oc=5",
         "published": "Fri, 04 Dec 2026 15:05:47 GMT",
         "source": "The Coal Trader",
-        "query": "coal imports China India"
+        "query": "Newcastle coal"
       },
       {
         "title": "Australian non-coking coal exports fall 10.3% in November to 17 Mt - The Coal Trader",
@@ -281,13 +288,6 @@
         "published": "Fri, 04 Dec 2026 00:03:10 GMT",
         "source": "Geomechanics.io",
         "query": "thermal coal price"
-      },
-      {
-        "title": "ICE Newcastle Coal Feb '29 Futures Price History - Barchart.com",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwelNId1RyMi1NU2I4X0tjMmNHUmU5clpkczJTWU9OWWdnZE02X0JndElCSnRWYkRoblJJOVpLS1p0SzdCWFhGQlJfeWZ3V0gtVkJPcXlRMmJ2NUJHSWRzN2ZWZ2JqMlE2cjFIbVg5a1BBME9sSnFSb0xveE9pQQ?oc=5",
-        "published": "Thu, 03 Dec 2026 23:48:49 GMT",
-        "source": "Barchart.com",
-        "query": "Newcastle coal"
       }
     ],
     "Agri": [
@@ -296,13 +296,6 @@
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHVqOURqR3ctN25zT29yU0UzRC1vUXhDWTJNVkFqVHBwcVBDc21pRTZ6QTFNY2hfVmZ1ZXdSVmw1N3U5T18wbHBDTEtrdmdORzhpMjN5S2pIWUw3R0lXd3pvTlllaXlqT19lLVh5OGE0Q2tXVDZfMEJaTEpqTC1icWNGX0lvOEtoVTZv?oc=5",
         "published": "Sat, 05 Dec 2026 13:53:58 GMT",
         "source": "AgroLatam",
-        "query": "corn soybean prices weather Brazil"
-      },
-      {
-        "title": "Soybean Price US, 5 Dec 2026: Demand Strong but Tariff Risk - CMB News",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT0Zhay1ES3VLRmhWSUNUWk42WmJDQVBSVjVJZVRZRDhRWWNnLXZUYzZkSEFlMk1tclg4cUhkMzFqczAwdHh0VVowbzItX0x6NHBTWTd3eTUtNmJGT3FHUkVYU0VUY0VmU2xtYXJnOXl2ZFpwNnVJcURkanZWc1FiSlhNYlZNY2R4Q2VQckNqcw?oc=5",
-        "published": "Sat, 05 Dec 2026 00:12:03 GMT",
-        "source": "CMB News",
         "query": "corn soybean prices weather Brazil"
       },
       {
@@ -334,10 +327,10 @@
         "query": "Bunge Viterra grain trading"
       },
       {
-        "title": "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump - Bloomberg",
+        "title": "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump - Bloomberg.com",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ0dxWFdkbWlwZG55UEpubDVDMXlkQ3Q2UmdKZU11SGtzYlJnOFV5bW5kdExydWZ3YjRGbzlBalhoSm9tNXlvcXotUS1KZkhEdzZBMVVMU0hoYWpPLWFRV0FRTndJNDRDSkdBcUVqNExUb1VpbjRtMUI2Z2tKMXk3eUdWWk5yUExQRE5jQThJMkVsdnY0VkF1SzVSZnRnMUduTVJyLWtCT0tzRGM3Q2h0bGlEcw?oc=5",
         "published": "Fri, 04 Dec 2026 19:14:02 GMT",
-        "source": "Bloomberg",
+        "source": "Bloomberg.com",
         "query": "Bunge Viterra grain trading"
       },
       {
@@ -360,6 +353,13 @@
         "published": "Fri, 04 Dec 2026 14:24:24 GMT",
         "source": "Miller Magazine",
         "query": "wheat prices Black Sea"
+      },
+      {
+        "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb19xaHlNSXluZzVoM0JuamtEbmtTbzBzSkJEbDBUQTQxZnNLQkhWWkp2S1BoTmEyS1M2MUpHNDFNcU1tc1cxU1NwTnBpbkhSWDVhalZ1alRna0M4V205THBkaGdJaUtfd2hyMDR1OGtKR0FhcWhnMVFsX3RGTFNuLWpFNlMydnFDWkYw?oc=5",
+        "published": "Fri, 04 Dec 2026 11:19:33 GMT",
+        "source": "The New York Times",
+        "query": "wheat prices Black Sea"
       }
     ],
     "Macro & geopolitics": [
@@ -371,13 +371,6 @@
         "query": "US dollar index commodities"
       },
       {
-        "title": "S P 500 Will the Easter bunny bring short term bulls a rotten egg - FOREX.com",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUljRFAzUFBVMk9DQTctMEZLY1RleWRBaUlfMXZmeFpDdGpQbmt0U3Y0RGROaW8zN3RiTEJZOWlMUWdlQ1pZLUlvRlEzaV9Yc2ZJYlRVbVlrdC1DZEd2bmpnbVF1RTZWSE1sVUdQaDIyWkI3YTZpN0dGQXpkNWF4ZDI3SVFFTjMyRFVCa0dTLU1ucjdBU1h3dGVTNGtzd284X25kMTJ5VmFGRm9BNGxmbGZ3?oc=5",
-        "published": "Sat, 05 Dec 2026 02:49:06 GMT",
-        "source": "FOREX.com",
-        "query": "US dollar index commodities"
-      },
-      {
         "title": "U.S. Dollar Retreats After Weak NFP Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSFR6WjZtbE1mWWdMMHZaaVl6VktIaVBNQVJqaTYtMDVNS1BTX1RnTm56T3p3RnRDTU1yWVB3dDFFWWxhM0x4SVFjSll5Ym9EZmx2b1F3UHd0VENKaEl6M2NDRDJ6Y3RBT3RZUkhyNTFUUThsOGVvQlhHZ1lhNUF4MXFHZFZuMzE4M3Z5MF9ESFd5WGFfZ2pDZVAzVEZGUlM0SmRuMDEzc2JNeG52ZklzbVlWbi1pNmRhdHVjdmRuMWhBYl9FRV9nQndmZE9iYWU5Y2Vn?oc=5",
         "published": "Sat, 05 Dec 2026 01:10:00 GMT",
@@ -385,9 +378,9 @@
         "query": "US dollar index commodities"
       },
       {
-        "title": "Video DAX to Top Out Silver Shaken Copper Probes 10yr High - FOREX.com",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQmo4ZXlzenVaaTBOZTBWSF9waHJUNm9OR21mVjFwcFYzZmllalpDY0VJZy1xMS0wakUyTVUyNW9KMkxPV0pyeXFRNnIzSGlWVFIzeHhHdVhBU0M1NE4xYXBYWFZVYVJQZFV0ZmpiZzVaZDdmNWg0OUcxc2RJVDBFRlhUeUgzLUdzRm1FNHJvOE55dDc0NjZfM2RJQ0lMNWRaZkpYZg?oc=5",
-        "published": "Sat, 05 Dec 2026 01:09:12 GMT",
+        "title": "BOE s Super Thursday festivities could set the tone for EUR GBP s next big move - FOREX.com",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONjY0ajdQUHl2VXFSVGNFMElOd0x2ZUcyazNzd01kZmlUWktVdFdJbGo4X3pzU3ZDVEZaTnQ2T0NYaXZ6X3hkc0oxbFY1NERhUXlHYk9VQnVvMjQ4X2dEUDNSUjdoYVZnRENER0s1S0pNY3BnZ2J3c0tXRTBuSDd5QlRlaHhuZVBpOVcyVFdLTTQzZnNjVUVRM0tfYkdnbm9qZ0g2WHRPRzZGZWZzSVF5TkRyWjNOQ0N1eUVlemo5Vl8?oc=5",
+        "published": "Fri, 04 Dec 2026 21:11:49 GMT",
         "source": "FOREX.com",
         "query": "US dollar index commodities"
       },
@@ -399,6 +392,13 @@
         "query": "Federal Reserve rate decision commodities"
       },
       {
+        "title": "Fed December Rate Decision Preview: Nonfarm Payrolls Unexpectedly Drop by 6,000, but Rate Hike Still Certain; How Will Gold React? - TradingKey",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGJyQ3Naelc4M19TXzNZQkx5UEhRSE9XUTB2TGVoNUFjWTQzeWJFNGkyTzhvaXRGa2lyU1RFeW4wMmRnY01wUmkteFdzVnpWUGVDVS1sMEw0bDI0SzhVRTd0UkJ4bzhCOTdyTVdmLXg3ODBKVktld3psdDR0NlVfc01LYVhtdUMxZzZyWF9pRnQ0aHM1VFFFXzZnTTF5R0N6Wm9ubmFLb2xINXV1WTUyZ21mUWVXNE1na3Z6cHhhb3Jyek5FWXBZOFVsb2pvazQ4U2M5QWFWZw?oc=5",
+        "published": "Fri, 04 Dec 2026 16:23:09 GMT",
+        "source": "TradingKey",
+        "query": "Federal Reserve rate decision commodities"
+      },
+      {
         "title": "Gold Pares Losses After U.S. Payrolls Unexpectedly Fall by 6,000 in November - PrimeXBT",
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYVZ3YXh5M1N3TDFFQmJ1TGVNTjY4cmVsR29zbEVJUHhvZ0tDQWtHdjFLQVJjN3ZVSHpLZWxJU3ZnZlZQTV9qNWZPSlRUWFNabkJzNkRIMkMxNV9oTllRRndtMXd2eHQ0UkQtS0tUNldEWFRuXzgxcUxPOV9lZllEZGM5MHQ3UkVTdkZnbmxGV2c4QUdQRDNENzdFMzBxTUkwWlQ0?oc=5",
         "published": "Fri, 04 Dec 2026 14:02:23 GMT",
@@ -406,17 +406,17 @@
         "query": "US dollar index commodities"
       },
       {
+        "title": "EUR/USD forecast: euro stays vulnerable as dollar holds firm | FOREX Friday - StoneX",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRXIwTll3dlZZaDJJNnpCdGhtV05GZjU2SzQ1UWYzQXpHZTRrMEJpa1Bob3RORTREcUhHY051YkVIeXNzOGE2bllRNEdWSFZ6Y0RBNk5JdExIRkREeFgwb1NqT0ItVll5RXQ5UGNCRWJfTHk4OXZHQ0Jzc18xUVNmeEJTTkE5WHhTZjlGNmtiNGROWHZIUlZHTHFzNnBnY3NRRVltTTlEU3o0eFNHcERNdmI2OUl6NEtUTXNrRg?oc=5",
+        "published": "Fri, 04 Dec 2026 13:28:49 GMT",
+        "source": "StoneX",
+        "query": "US dollar index commodities"
+      },
+      {
         "title": "Bloomberg\u2019s Simon White: The Fed Has Pivoted at This Point Before\u2026 Or Risked a Feedback Loop Leading to a 33% Equity Drawdown - The Dark Side Of The Boom",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa1hGMUFsbk50UFJxTW5McmhVRGZ2Q0hFSm9ZVmhvTGdmalE3elMzdnp1SjBtZ08wQmNEelA3T2NFUVl1VzFxQ0FvTnBnQ3R3ZFp5aXhQOU5iVGQ1U09URjlZNlpVZWJRM0NSMkNNQ3B2RFJBRFFUSVNfVl9OS2NMRTRvRW8?oc=5",
         "published": "Fri, 04 Dec 2026 10:01:55 GMT",
         "source": "The Dark Side Of The Boom",
-        "query": "Federal Reserve rate decision commodities"
-      },
-      {
-        "title": "Gold Slumps As Dollar Rallies Ahead Of US Jobs Report - Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeVZ6bG9ReU0ycG8yMThwbTc0S3lIcDFnSFllNzhCbkRiaHgwVDlXY2gtYUxIa1hMYnZBeUFTR1BGbXZVYzlod3dIQmRseXE1Sk9qa29JZFkzSm9BWjdQUDBuZW9VbWFSQzhMTzRkSzk2WEwzUE1RaWJsY2ROUWJSeEszZXlwZw?oc=5",
-        "published": "Fri, 04 Dec 2026 09:38:00 GMT",
-        "source": "Nasdaq",
         "query": "Federal Reserve rate decision commodities"
       },
       {
@@ -436,17 +436,17 @@
     ],
     "Glencore": [
       {
+        "title": "Price to book forward of Glencore plc Unsponsored ADR \u2013 SWB:8GCA - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOalFsbEdVc0pBbWcwRkVyVFFOYW1UTmNyZ2tCQUdWd1loUGZDNW5FdDl2QjN6WEdzRVBqaF91aVM0Q3VZMlk2MlVzZkhBS0kwMV9RSDlfUDJGTGVhSGx5OWpVV2hjNkhWM2xpNGFZc0hGaUhieHlKOXBxRDVueENITzlLXy15SUdfUVIzNldQMUZzSzBJaGhSRg?oc=5",
+        "published": "Sat, 05 Dec 2026 13:54:39 GMT",
+        "source": "TradingView",
+        "query": "Glencore"
+      },
+      {
         "title": "Glencore plc (GLEN.L) Stock Price, News, Quote & History - Yahoo! Finance Canada",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Td1A3djZtOENRcTRoM19SNVNZRlRpTnljS19kR1kxclpPaUNwRFdidU5YRlplMzVteTNrT2ptTVB0M01DaVppSnI3aDAtQzJNd3phdw?oc=5",
         "published": "Sat, 05 Dec 2026 09:08:18 GMT",
         "source": "Yahoo! Finance Canada",
-        "query": "Glencore"
-      },
-      {
-        "title": "Glencore plc (GLEN.L) stock price, news, quote and history - Yahoo Finance Australia",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aTmpyN19DT1B2U2U5OE5MNl9FV2xJLW5KUENHakVCTFRCSVZJQVpxallTRC14YVZvOEozLWJQZHFKd3lPWXY3UnA2eXVCZzU1TWVfZQ?oc=5",
-        "published": "Fri, 04 Dec 2026 12:39:14 GMT",
-        "source": "Yahoo Finance Australia",
         "query": "Glencore"
       },
       {
@@ -494,6 +494,13 @@
     ],
     "Trading houses": [
       {
+        "title": "Bristow Group Inc. (VTOL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jRnE1cUdZWHF0bDlzbzlNZXVjZzJyUUlxbVJzSlZ4ZXd4QnFDMXpzNE9EYUNPOGZBSEhYMEVQTEdibTh1NFFET0Ytb2FKejZpZUE?oc=5",
+        "published": "Sat, 05 Dec 2026 06:37:30 GMT",
+        "source": "Yahoo! Finance Canada",
+        "query": "Trafigura OR Vitol OR Mercuria OR Gunvor trading profit"
+      },
+      {
         "title": "PUSHING FOR DISCOUNTS \u2013 Traders Push for Discounts for Venezuelan Oil as Shipping Costs Soar - EnergyNow.com",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSU4wVUZtQjBDTUthSzZTSklIdGhKZ252OVZmWjVPejc2NUJfU3M1MkZXd3NnOGoxYmpJamgzc04xMmtfbENFSHY5eHV5ZWV6aGlFRFRuQ0V4UUVvcDZvTENIWk1MRkRvTXB5c3o4ajBHX2g4aXh6TzM3MUw2VzFsdDZZSkxRNlkxZmFRWUlUTUhvQVdvc2J4Sm1VR2lDeGlU?oc=5",
         "published": "Fri, 04 Dec 2026 19:06:27 GMT",
@@ -508,17 +515,17 @@
         "query": "Trafigura OR Vitol OR Mercuria OR Gunvor trading profit"
       },
       {
+        "title": "Ten Seafarers stuck on grounded Ukrainian grain ship off Turkey - TradeWinds News",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeXZLNlZfQXNHWVVkblNpX2lsZnZVZmJTemlkblU2bjdJSHZNQ1o5YjAtOGxwY2VXdXJYMHNyU0VXaTNLbDVfT2FKek5ob2lEQ0RyZjVmd1Y5R1FuTXdlQVo1RGExVWpaNEZRREVHdEdPay00RmtTUmZSdmJtMDJ3Q2lid0hRS0pJOTdRSWxWRDI3eVRqS2JKYzZOcjVQazBkc1BFRk1YWklPcDFvWUp5WUtiMGNRUUpI?oc=5",
+        "published": "Thu, 03 Dec 2026 12:11:00 GMT",
+        "source": "TradeWinds News",
+        "query": "Trafigura OR Vitol OR Mercuria OR Gunvor trading profit"
+      },
+      {
         "title": "Mercuria Reports Nine-Month Revenue and Profit Growth - TipRanks",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMVduWHZqUUo4dXJ2aXBGekhMcktUODBadkRHZTltTHRtX0hjTmRsWWNtWWhHYzlPMEFkY0cyYnhndDc2YU9hRkNnX0lBOFJCZDV3eUFUT3VpZzJCX2FMVDVhVDZVRy1HYTJCei1VV3BCS2N0LU1oVGNZS1lZZFYwTzcyQmlKS25iVWlNbFNBbVhheElrSGY5ZVZLQ3ZNWW5BUUxsUUplS2g?oc=5",
         "published": "Thu, 03 Dec 2026 08:33:09 GMT",
         "source": "TipRanks",
-        "query": "Trafigura OR Vitol OR Mercuria OR Gunvor trading profit"
-      },
-      {
-        "title": "GasLog LNG carrier \u2018targeted in a projectile attack\u2019 in Strait of Hormuz - TradeWinds News",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQjJjNjRkM1F5OTZ0WTk0b21DYUE1OWQyZmg4Q25GeHRVRTA4QVVYd1FjdE9WQmtKV2R4Z1N5OXBvbXJjSk1nM1hGZDRkWFAwTm1iclp6TkJRejMydlhzZ2c1aEJhYVBpcHpyaUduQzF3bHhsdDNZRElZd1hLaVlRUzJTazJ6ODJmNWw0UUFYSFd3a1FyZWFKLXo5TGl3bzF1cFhGR1IyOUdTQXMzcnExcWh6OEpGd2ZGWGJOZw?oc=5",
-        "published": "Wed, 02 Dec 2026 14:37:01 GMT",
-        "source": "TradeWinds News",
         "query": "Trafigura OR Vitol OR Mercuria OR Gunvor trading profit"
       }
     ]
